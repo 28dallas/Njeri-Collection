@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nerue RTW | Luxury Fashion Storefront</title>
+  <meta name="description" content="Nerue RTW - Premium luxury fashion e-commerce experience with high-end editorial photography and curated collections.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div class="container d-flex justify-content-between align-items-center small">
+        <div class="topbar-text">Curated luxury fashion • Free shipping on orders over $500 • Hassle-free returns</div>
+        <div class="d-flex gap-3 align-items-center">
+          <select class="form-select form-select-sm border-0 bg-transparent text-muted" aria-label="Currency selector">
+            <option selected>USD</option>
+            <option>EUR</option>
+            <option>GBP</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Nerue RTW</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Collections</a></li>
+            <li class="nav-item"><a class="nav-link" href="#lookbook">Lookbook</a></li>
+            <li class="nav-item"><a class="nav-link" href="#footer">Contact</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2">
+            <button class="btn btn-icon" aria-label="Search"><i class="bi bi-search"></i></button>
+            <a class="btn btn-icon" href="product.html" aria-label="Profile"><i class="bi bi-person"></i></a>
+            <button class="btn btn-icon position-relative" aria-label="Wishlist">
+              <i class="bi bi-heart"></i>
+              <span class="badge bg-accent-gold rounded-circle position-absolute top-0 start-100 translate-middle" style="font-size: 0.6rem;">2</span>
+            </button>
+            <button class="btn btn-icon position-relative" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer" aria-controls="cartDrawer" aria-label="Shopping Cart">
+              <i class="bi bi-shopping-bag"></i>
+              <span id="cart-counter" class="badge bg-accent-gold rounded-circle position-absolute top-0 start-100 translate-middle" style="font-size: 0.6rem;">0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center gx-5 py-5">
+          <div class="col-lg-6 hero-content">
+            <span class="eyebrow">New Collection Spring 2024</span>
+            <h1>Avant-garde elegance meets contemporary luxury.</h1>
+            <p>Discover meticulously curated collections from emerging and established designers. Premium fabrics, impeccable craftsmanship, and editorial styling for the discerning eye.</p>
+            <div class="d-flex flex-column flex-sm-row gap-3 mt-4">
+              <a href="shop.html" class="btn btn-primary btn-lg">Explore Collection</a>
+              <a href="gallery.html" class="btn btn-outline-light btn-lg">View Lookbook</a>
+            </div>
+          </div>
+          <div class="col-lg-6 mt-5 mt-lg-0">
+            <div class="hero-card">
+              <video class="hero-video" autoplay muted loop playsinline>
+                <source src="assets/MM/MVI_1081.MP4" type="video/mp4">
+              </video>
+              <div class="hero-overlay">
+                <span class="badge">Premium Editorial</span>
+                <h2>Curated fashion for the modern aesthetic.</h2>
+                <p>Experience high-fashion storytelling through our exclusive editorial collection.</p>
+                <a href="shop.html" class="btn btn-light btn-lg">Shop Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="container">
+        <div class="row align-items-center gx-5">
+          <div class="col-lg-6">
+            <span class="eyebrow">Behind the Scenes</span>
+            <h2>Studio & Editorial Excellence</h2>
+            <p>Every piece in our collection is captured in professional studio settings with dramatic lighting, rich textures, and cinematic direction—ensuring you see premium quality details.</p>
+            <a href="gallery.html" class="btn btn-primary btn-lg mt-4">Explore Media</a>
+          </div>
+          <div class="col-lg-6">
+            <div class="rounded-5 overflow-hidden" style="aspect-ratio: 4/5; background: var(--surface-light);">
+              <video class="w-100 h-100" style="object-fit: cover;" autoplay muted loop playsinline>
+                <source src="assets/MM/MVI_1082.MP4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lookbook">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="eyebrow">Curated Collections</span>
+          <h2>Explore Our Lookbook</h2>
+          <p>Sharp professional fashion photography featuring full-body model poses, fabric close-ups, and avant-garde styling.</p>
+        </div>
+        <div class="editorial-grid">
+          <div class="lookbook-item">
+            <img src="assets/images/IMG_0908.jpg" alt="Premium Apparel Collection">
+            <div class="lookbook-overlay">
+              <h3>Premium Apparel</h3>
+              <p>Avant-garde designs with impeccable tailoring</p>
+            </div>
+          </div>
+          <div class="lookbook-item">
+            <img src="assets/images/IMG_0909.jpg" alt="Fabric Details">
+            <div class="lookbook-overlay">
+              <h3>Textile Mastery</h3>
+              <p>Close-up details of premium fabrics and weaves</p>
+            </div>
+          </div>
+          <div class="lookbook-item">
+            <img src="assets/images/IMG_0910.jpg" alt="Accessories Collection">
+            <div class="lookbook-overlay">
+              <h3>Curated Accessories</h3>
+              <p>Handcrafted pieces with minimalist design</p>
+            </div>
+          </div>
+          <div class="lookbook-item">
+            <img src="assets/images/IMG_0911.jpg" alt="Lifestyle Editorial">
+            <div class="lookbook-overlay">
+              <h3>Lifestyle Editorial</h3>
+              <p>Inspirational styling for modern living</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections" class="alt">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="eyebrow">Shop by Category</span>
+          <h2>Designer Collections</h2>
+          <p>Expertly curated selections across premium fashion categories.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-3 col-sm-6">
+            <div class="category-card">
+              <img src="assets/images/IMG_0908.jpg" alt="Premium Apparel">
+              <div class="category-content">
+                <span class="badge">Apparel</span>
+                <h3>Premium Clothing</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="category-card">
+              <img src="assets/images/IMG_0909.jpg" alt="Designer Accessories">
+              <div class="category-content">
+                <span class="badge">Accessories</span>
+                <h3>Designer Pieces</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="category-card">
+              <img src="assets/images/IMG_0910.jpg" alt="Handcrafted Items">
+              <div class="category-content">
+                <span class="badge">Artisan</span>
+                <h3>Handcrafted</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="category-card">
+              <img src="assets/images/IMG_0911.jpg" alt="Limited Edition">
+              <div class="category-content">
+                <span class="badge">Exclusive</span>
+                <h3>Limited Edition</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+              <div class="category-content p-4 text-white">
+                <span class="badge bg-dark bg-opacity-75 mb-2">Electronics</span>
+                <h3 class="h5">Audio & Smart Home</h3>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <article class="category-card rounded-4 overflow-hidden position-relative">
+              <img src="assets/images/IMG_0909.jpg" alt="Apparel" class="img-fluid">
+              <div class="category-content p-4 text-white">
+                <span class="badge bg-dark bg-opacity-75 mb-2">Apparel</span>
+                <h3 class="h5">Minimal Lifestyle Wear</h3>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <article class="category-card rounded-4 overflow-hidden position-relative">
+              <img src="assets/images/IMG_0910.jpg" alt="Handmade" class="img-fluid">
+              <div class="category-content p-4 text-white">
+                <span class="badge bg-dark bg-opacity-75 mb-2">Handmade</span>
+                <h3 class="h5">Crafted Home Goods</h3>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <article class="category-card rounded-4 overflow-hidden position-relative">
+              <img src="assets/images/IMG_0911.jpg" alt="Accessories" class="img-fluid">
+              <div class="category-content p-4 text-white">
+                <span class="badge bg-dark bg-opacity-75 mb-2">Accessories</span>
+                <h3 class="h5">Everyday Essentials</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="eyebrow">Featured Selection</span>
+          <h2>Curated Luxury Pieces</h2>
+          <p>Handpicked designs from premium brands and emerging designers.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <div class="product-media">
+                <img src="assets/images/IMG_0912.jpg" alt="Premium fashion piece">
+                <span class="product-badge">Exclusive</span>
+                <div class="product-overlay">
+                  <button class="btn btn-light rounded-circle" aria-label="Quick view"><i class="bi bi-eye"></i></button>
+                  <button class="btn btn-light rounded-circle" aria-label="Add to wishlist"><i class="bi bi-heart"></i></button>
+                </div>
+              </div>
+              <div class="product-content">
+                <p style="font-size: 0.85rem; margin: 0 0 0.5rem;">Luxury Apparel</p>
+                <h3 class="product-title">Sculpted Silk Blend Shirt</h3>
+                <div class="product-price">$485</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <div class="product-media">
+                <img src="assets/images/IMG_0913.jpg" alt="Designer accessory">
+                <span class="product-badge">New</span>
+                <div class="product-overlay">
+                  <button class="btn btn-light rounded-circle" aria-label="Quick view"><i class="bi bi-eye"></i></button>
+                  <button class="btn btn-light rounded-circle" aria-label="Add to wishlist"><i class="bi bi-heart"></i></button>
+                </div>
+              </div>
+              <div class="product-content">
+                <p style="font-size: 0.85rem; margin: 0 0 0.5rem;">Accessories</p>
+                <h3 class="product-title">Leather Crossbody Bag</h3>
+                <div class="product-price">$625</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <div class="product-media">
+                <img src="assets/images/IMG_0914.jpg" alt="Designer shoes">
+                <span class="product-badge">Best Seller</span>
+                <div class="product-overlay">
+                  <button class="btn btn-light rounded-circle" aria-label="Quick view"><i class="bi bi-eye"></i></button>
+                  <button class="btn btn-light rounded-circle" aria-label="Add to wishlist"><i class="bi bi-heart"></i></button>
+                </div>
+              </div>
+              <div class="product-content">
+                <p style="font-size: 0.85rem; margin: 0 0 0.5rem;">Footwear</p>
+                <h3 class="product-title">Minimal Leather Loafers</h3>
+                <div class="product-price">$395</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="product-card">
+              <div class="product-media">
+                <img src="assets/images/IMG_0915.jpg" alt="Statement piece">
+                <span class="product-badge">Limited</span>
+                <div class="product-overlay">
+                  <button class="btn btn-light rounded-circle" aria-label="Quick view"><i class="bi bi-eye"></i></button>
+                  <button class="btn btn-light rounded-circle" aria-label="Add to wishlist"><i class="bi bi-heart"></i></button>
+                </div>
+              </div>
+              <div class="product-content">
+                <p style="font-size: 0.85rem; margin: 0 0 0.5rem;">Jewelry</p>
+                <h3 class="product-title">Gold-Plated Pendant</h3>
+                <div class="product-price">$280</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-5">
+          <a href="shop.html" class="btn btn-outline-light btn-lg">View All Collections</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="container text-center">
+        <h2 class="mb-4">Why Choose Nerue RTW</h2>
+        <div class="row g-4">
+          <div class="col-md-3">
+            <div style="padding: 2rem;">
+              <i class="bi bi-star-fill" style="font-size: 2rem; color: var(--accent-gold);"></i>
+              <h5 class="mt-3">Premium Curation</h5>
+              <p style="color: var(--text-soft);">Hand-selected pieces from established and emerging designers.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div style="padding: 2rem;">
+              <i class="bi bi-camera" style="font-size: 2rem; color: var(--accent-gold);"></i>
+              <h5 class="mt-3">Editorial Photography</h5>
+              <p style="color: var(--text-soft);">Studio-quality imagery with dramatic lighting and styling.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div style="padding: 2rem;">
+              <i class="bi bi-shield-check" style="font-size: 2rem; color: var(--accent-gold);"></i>
+              <h5 class="mt-3">Authenticity Guaranteed</h5>
+              <p style="color: var(--text-soft);">100% authentic products with full certificates of authenticity.</p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div style="padding: 2rem;">
+              <i class="bi bi-gift" style="font-size: 2rem; color: var(--accent-gold);"></i>
+              <h5 class="mt-3">Premium Packaging</h5>
+              <p style="color: var(--text-soft);">Luxury unboxing experience with refined presentation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2>Join Our Exclusive Circle</h2>
+          <p style="color: var(--text-soft); max-width: 600px; margin: 1.5rem auto;">Subscribe to receive early access to new collections, exclusive previews, and personalized styling recommendations.</p>
+        </div>
+        <form class="row g-2 justify-content-center">
+          <div class="col-md-5">
+            <input type="email" class="form-control form-control-lg" placeholder="Your email address" aria-label="Email address" required style="background: var(--surface); border: 1px solid var(--border); color: var(--text);">
+          </div>
+          <div class="col-md-auto">
+            <button type="submit" class="btn btn-primary btn-lg">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div class="container py-5">
+      <div class="row gy-4 mb-5">
+        <div class="col-lg-3">
+          <a class="navbar-brand mb-3 d-inline-block" href="#">Nerue RTW</a>
+          <p style="color: var(--text-soft); font-size: 0.9rem;">Luxury fashion e-commerce for the discerning eye. Premium curation, editorial excellence, and effortless discovery.</p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#" class="btn btn-icon" title="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="btn btn-icon" title="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="btn btn-icon" title="Twitter"><i class="bi bi-twitter"></i></a>
+            <a href="#" class="btn btn-icon" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-3">
+          <h5 style="font-weight: 700; margin-bottom: 1.5rem;">Shop</h5>
+          <ul style="list-style: none; padding: 0; margin: 0;">
+            <li style="margin-bottom: 0.8rem;"><a href="shop.html" style="color: var(--text-soft); text-decoration: none;">All Collections</a></li>
+            <li style="margin-bottom: 0.8rem;"><a href="gallery.html" style="color: var(--text-soft); text-decoration: none;">Lookbook</a></li>
+            <li style="margin-bottom: 0.8rem;"><a href="#" style="color: var(--text-soft); text-decoration: none;">New Arrivals</a></li>
+            <li style="margin-bottom: 0.8rem;"><a href="#" style="color: var(--text-soft); text-decoration: none;">Sale</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5 style="font-weight: 700; margin-bottom: 1.5rem;">Support</h5>
+          <ul style="list-style: none; padding: 0; margin: 0;">
+            <li style="margin-bottom: 0.8rem;"><a href="#" style="color: var(--text-soft); text-decoration: none;">FAQ</a></li>
+            <li style="margin-bottom: 0.8rem;"><a href="#" style="color: var(--text-soft); text-decoration: none;">Shipping Info</a></li>
+            <li style="margin-bottom: 0.8rem;"><a href="#" style="color: var(--text-soft); text-decoration: none;">Returns & Exchanges</a></li>
+            <li style="margin-bottom: 0.8rem;"><a href="#" style="color: var(--text-soft); text-decoration: none;">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5 style="font-weight: 700; margin-bottom: 1.5rem;">Contact</h5>
+          <p style="color: var(--text-soft); font-size: 0.9rem; margin-bottom: 0.8rem;">Email: <a href="mailto:hello@neruertw.com" style="color: var(--accent-gold); text-decoration: none;">hello@neruertw.com</a></p>
+          <p style="color: var(--text-soft); font-size: 0.9rem; margin-bottom: 0.8rem;">Phone: <a href="tel:+15551234567" style="color: var(--accent-gold); text-decoration: none;">+1 (555) 123-4567</a></p>
+          <p style="color: var(--text-soft); font-size: 0.9rem;">New York, NY • London, UK</p>
+        </div>
+      </div>
+      <div style="border-top: 1px solid var(--border); padding-top: 2rem;">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p style="color: var(--text-muted); font-size: 0.85rem; margin: 0;">&copy; 2024 Nerue RTW. All rights reserved.</p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <p style="color: var(--text-muted); font-size: 0.85rem; margin: 0;">
+              <a href="#" style="color: var(--text-muted); text-decoration: none; margin-right: 1rem;">Privacy Policy</a>
+              <a href="#" style="color: var(--text-muted); text-decoration: none; margin-right: 1rem;">Terms of Service</a>
+              <a href="#" style="color: var(--text-muted); text-decoration: none;">Sitemap</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartDrawer" aria-labelledby="cartDrawerLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title" id="cartDrawerLabel">Shopping Cart</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div class="cart-items flex-grow-1">
+        <div class="text-center" style="padding: 3rem 1rem; color: var(--text-muted);">Your cart is empty</div>
+      </div>
+      <div style="border-top: 1px solid var(--border); padding-top: 1.5rem;">
+        <div class="d-flex justify-content-between mb-3">
+          <span style="font-weight: 600;">Subtotal</span>
+          <span style="font-weight: 700;">$0.00</span>
+        </div>
+        <a href="cart.html" class="btn btn-outline-light w-100 mb-2">View Cart</a>
+        <a href="checkout.html" class="btn btn-primary w-100">Checkout</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
